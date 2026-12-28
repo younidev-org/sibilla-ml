@@ -1,2 +1,1 @@
-# sibilla-ml
-Machine learning pipeline for static malware detection, model training and evaluation.
+BFSort > sibilla-e (feature extraction) > sibilla-b (dataset builder) > sibilla-ml (training) > Trained model > sibilla-av (Final Product)
